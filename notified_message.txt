@@ -11291,3 +11291,56 @@ Failed sources: Gartner Newsroom, SIAM Press Releases
 —
 <i>Daily tracker report</i>
 
+========================================================================
+Run: 2026-12-02 12:38:05 IST
+Sources: 8 | ok: 5 | failed: 3 | new reports: 7
+Failed sources: Gartner Newsroom, Anarock Research Reports, SIAM Press Releases
+========================================================================
+
+📊 <b>Blog &amp; Report Monitor</b>
+🕒 <i>Generated 2026-12-02 12:38 IST</i>
+
+🏢 <b>Counterpoint Research</b>
+🔗 <a href="https://counterpointresearch.com/en/insights">Website</a>
+<b>New reports:</b> 2
+1. <a href="https://counterpointresearch.com/en/insights/ai-turns-nand-from-commodity-to-contract-long-term-deals-lock-up-and-supply">AI Turns NAND From Commodity to Contract; Long-Term Deals Lock Up 2027 and 2028 Supply</a>
+2. <a href="https://counterpointresearch.com/en/insights/galaxy-z-fold8-series-leads-after-three-weeks-but-iphone-duo-narrows-gap">Galaxy Z Fold8 Series Leads After Three Weeks, but iPhone Duo Narrows Gap by Topping Week Three</a>
+
+🏢 <b>Gartner Newsroom</b>
+🔗 <a href="https://www.gartner.com/en/newsroom/archive">Website</a>
+⚠️ <b>Failed to fetch report.</b> Please check the tracker log.
+
+🏢 <b>CRISIL - All Our Thinking</b>
+🔗 <a href="https://www.crisil.com/en/home/what-we-think/all-our-thinking.html">Website</a>
+<b>New reports:</b> 0
+<i>No new reports for now. Stay tuned ✌️</i>
+
+🏢 <b>Cushman &amp; Wakefield India Insights</b>
+🔗 <a href="https://www.cushmanwakefield.com/en/india/insights">Website</a>
+<b>New reports:</b> 0
+<i>No new reports for now. Stay tuned ✌️</i>
+
+🏢 <b>TKC Perspective</b>
+🔗 <a href="https://tkc.in/feed/">Website</a>
+<b>New reports:</b> 5
+1. <a href="https://tkc.in/d2c-food-brand-distribution-strategy-india/">When Should D2C Food Brands in India Expand Offline?</a>
+2. <a href="https://tkc.in/ai-generated-food-images-disclosure/">How Should Restaurants Label AI-Generated Food Images?</a>
+3. <a href="https://tkc.in/homegrown-dairy-brands-india/">How Homegrown Dairy Brands in India Built an Advantage</a>
+4. <a href="https://tkc.in/packaging-cost-inflation-india-fmcg-strategy-2026/">When Should India’s FMCG Brands Pass On Rising Packaging Costs?</a>
+5. <a href="https://tkc.in/flipkart-minutes-dark-store-strategy/">Where Should Flipkart’s Next CEO Invest in Quick Commerce?</a>
+
+🏢 <b>Anarock Research Reports</b>
+🔗 <a href="https://www.anarock.com/research/research-reports">Website</a>
+⚠️ <b>Failed to fetch report.</b> Please check the tracker log.
+
+🏢 <b>SIAM Press Releases</b>
+🔗 <a href="https://www.siam.in/news-&amp;-updates/press-releases">Website</a>
+⚠️ <b>Failed to fetch report.</b> Please check the tracker log.
+
+🏢 <b>FADA Press Releases</b>
+🔗 <a href="https://fada.in/press-release-list.php">Website</a>
+<b>New reports:</b> 0
+<i>No new reports for now. Stay tuned ✌️</i>
+—
+<i>Daily tracker report</i>
+
